@@ -475,7 +475,7 @@
     <!-- FAQ SECTION -->
     <div id="faq-section" class="section active">
       <div class="controls-bar">
-        <input type="text" id="searchInput" class="search-input" placeholder="Search misconceptions (e.g., women, science, charity, Jesus)..." oninput="renderFAQs()" />
+        <input type="text" id="searchInput" class="search-input" placeholder="Search misconceptions (e.g., women, science, charity, Jesus, Arabs, Ka'bah)..." oninput="renderFAQs()" />
         <div class="filter-pills" id="categoryPills"></div>
       </div>
       <div class="faq-list" id="faqList"></div>
@@ -602,18 +602,18 @@
     // ==========================================
     const faqData = [
       {
-        category: "Beliefs & Prophets",
-        myth: "Do Muslims worship a different God than Jews and Christians?",
-        summary: "No. 'Allah' is simply the Arabic word for God—the same One God of Abraham, Moses, and Jesus. Arabic-speaking Christians and Jews also use the word 'Allah' in their Bibles and prayers.",
+        category: "Identity & Universalism",
+        myth: "Is Islam only for Arabs?",
+        summary: "No. Islam is for people of every nationality and background. The Qur'an explains that Allah created different nations and tribes so that people may know one another, and honor before Allah is based on righteousness.",
         quran: {
-          text: "Say, 'We have believed in Allah and in what was revealed to us and what was revealed to Abraham, Ishmael, Isaac, Jacob, and the Descendants, and in what was given to Moses and Jesus and to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [submitting] to Him.'",
-          ref: "Qur'an 3:84"
+          text: "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you.",
+          ref: "Qur'an 49:13 (Quran.com)"
         },
         hadith: {
-          text: "The Prophet (peace be upon him) said: 'Both in this world and in the Hereafter, I am the nearest of all the people to Jesus, the son of Mary. The prophets are paternal brothers; their mothers are different, but their religion is one.'",
-          ref: "Sahih al-Bukhari 3443"
+          text: "The Prophet Muhammad (peace be upon him) reminded people in his farewell address that all humanity shares a common origin and that superiority lies in piety and good deeds rather than ethnicity or lineage.",
+          ref: "Musnad Ahmad 23489 & Related Authentic Narrations"
         },
-        context: "Linguistically, 'Allah' comes from 'Al-Ilah' (The God), sharing the same Semitic root as the Hebrew 'Elohim' and Aramaic 'Elaha'."
+        context: "While the Qur'an was revealed in Arabic and the Prophet (peace be upon him) lived in Arabia, Muslims today make up a global community spanning every continent, culture, and language."
       },
       {
         category: "Women & Family",
@@ -628,6 +628,20 @@
           ref: "Jami` at-Tirmidhi 1162 (Hasan Sahih)"
         },
         context: "Many restrictive practices seen in certain regions stem from local cultural traditions rather than Islamic scripture."
+      },
+      {
+        category: "Women & Family",
+        myth: "Does Islam prevent women from gaining an education?",
+        summary: "No. Women's learning is supported in the Sunnah. When women requested time to learn from Prophet Muhammad (peace be upon him), he arranged a special day to teach them.",
+        quran: {
+          text: "And those who strive for Us—We will surely guide them to Our ways. And indeed, Allah is with the doers of good.",
+          ref: "Qur'an 29:69"
+        },
+        hadith: {
+          text: "Narrated Abu Sa`id Al-Khudri: Some women requested the Prophet (peace be upon him) to fix a day for them as the men were taking all his time. On that he promised them one day for religious lessons and commandments.",
+          ref: "Sahih al-Bukhari, Hadith 101 (Sunnah.com)"
+        },
+        context: "Women in early Islamic history actively studied, asked questions, taught others, and preserved Hadith—most notably Aisha (may Allah be pleased with her), who was consulted by senior Companions."
       },
       {
         category: "Terminology",
@@ -645,17 +659,45 @@
       },
       {
         category: "Social Justice",
-        myth: "Does Islam encourage compulsion in religion?",
-        summary: "No. Faith in Islam is only valid when accepted sincerely and voluntarily. Forced conversion is explicitly prohibited in the Qur'an.",
+        myth: "Does Islam allow people to be forced to become Muslims?",
+        summary: "No. The Qur'an states, 'There shall be no compulsion in religion.' People should be invited to understand Islam thoughtfully and voluntarily without being forced to accept it.",
         quran: {
           text: "There shall be no compulsion in [acceptance of] the religion. The right course has become clear from the wrong.",
-          ref: "Qur'an 2:256"
+          ref: "Qur'an 2:256 (Quran.com)"
         },
         hadith: {
           text: "The Prophet (peace be upon him) established treaties protecting the religious freedom, churches, and synagogues of non-Muslim citizens living under Muslim governance.",
           ref: "Historical Covenants & Sunan Abi Dawud 3052"
         },
-        context: "Throughout history, diverse religious communities coexisted for centuries in regions such as Al-Andalus (Spain), Baghdad, and the Levant."
+        context: "Faith in Islam requires sincere personal conviction, so forced conversion is invalid in principle and prohibited in scripture."
+      },
+      {
+        category: "Beliefs & Worship",
+        myth: "Do Muslims worship the Ka'bah?",
+        summary: "No. Muslims worship Allah alone. The Ka'bah is the Qiblah—the direction Muslims face during prayer—and the Qur'an instructs people to worship the Lord of the Sacred House.",
+        quran: {
+          text: "So turn your face toward Al-Masjid al-Haram... And let them worship the Lord of this House.",
+          ref: "Qur'an 2:144 & Qur'an 106:3 (Quran.com)"
+        },
+        hadith: {
+          text: "Narrated by the Companions that the Ka'bah is a structure honored as a symbol of unity and the Qiblah in prayer, while worship, supplication, and devotion belong solely to Allah.",
+          ref: "Sahih al-Bukhari & Classical Islamic Creed"
+        },
+        context: "Facing a shared focal point during Salah unites Muslims worldwide in direction and order, while keeping all worship directed exclusively to the Creator of the Ka'bah."
+      },
+      {
+        category: "Social Justice",
+        myth: "Does Islam forbid kindness towards people of other religions?",
+        summary: "No. The Qur'an permits kindness and fairness towards people who have neither fought Muslims because of their faith nor driven them from their homes. Religious differences do not justify mistreatment.",
+        quran: {
+          text: "Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes—from being righteous toward them and acting justly toward them. Indeed, Allah loves those who act justly.",
+          ref: "Qur'an 60:8 (Quran.com)"
+        },
+        hadith: {
+          text: "The Prophet (peace be upon him) warned that whoever wrongs a non-Muslim citizen under covenant, diminishes their rights, burdens them beyond capacity, or takes something from them without consent, he will be their opponent on the Day of Resurrection.",
+          ref: "Sunan Abi Dawud 3052"
+        },
+        context: "Fairness, good manners, honoring agreements, and treating neighbors of all faiths with respect are foundational to Islamic ethics."
       },
       {
         category: "Science & Knowledge",
@@ -686,7 +728,7 @@
         context: "Evaluating historical events requires looking at the social customs and norms of 7th-century Arabia rather than imposing modern standards anachronistically, alongside Aisha's (may Allah be pleased with her) lasting scholarly authority."
       },
       {
-        category: "Beliefs & Prophets",
+        category: "Beliefs & Worship",
         myth: "Why did Allah create human beings?",
         summary: "In the Qur'an, Allah explains that He created jinn and humankind so that they may worship Him—meaning conscious devotion, gratitude, moral accountability, and living in alignment with His guidance.",
         quran: {
